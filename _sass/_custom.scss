@@ -1,0 +1,159 @@
+/*******************************************************************************
+ * Site customizations on top of al_folio_core.
+ * Loaded last by assets/css/main.scss, so rules here override the theme.
+ ******************************************************************************/
+
+@use "variables" as v;
+
+:root {
+  --global-theme-color: #{v.$blue-color};
+  --global-hover-color: #{v.$blue-color};
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  font-weight: normal;
+
+  strong {
+    font-weight: 600;
+  }
+}
+
+// The theme makes the current menu item bold, which shifts the menu
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  font-weight: normal;
+}
+
+// Home page
+
+.clearfix {
+  margin-bottom: 1rem;
+}
+
+.news {
+  margin-bottom: 1rem;
+}
+
+.desc {
+  margin-bottom: 2rem;
+  font-size: 0.99rem;
+
+  a {
+    color: inherit;
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}
+
+.profile.float-right {
+  margin-left: 1.1rem;
+}
+
+.profile.float-left {
+  margin-right: 1.1rem;
+}
+
+@media (min-width: 576px) {
+  .profile {
+    width: 23%;
+  }
+}
+
+// Tables
+
+table th {
+  font-weight: 600;
+}
+
+.table.table-striped {
+  th,
+  td {
+    padding: 1rem 0.75rem;
+    border: 1px solid #dee2e6;
+  }
+
+  td {
+    font-weight: 300;
+  }
+
+  tr:nth-of-type(odd) {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+}
+
+// Publications
+
+.btn.publication-filter-btn {
+  margin: 0.375rem 0.375rem 0.375rem 0;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  border-radius: 1rem;
+  font-size: 0.81rem;
+  color: #fff;
+  background-color: #33b5e5;
+  box-shadow:
+    0 2px 5px 0 rgba(0, 0, 0, 0.16),
+    0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+  &:hover {
+    background-color: #4abde8;
+  }
+
+  &.active {
+    background-color: #14799e;
+  }
+
+  &.btn-primary {
+    background-color: #4285f4;
+
+    &:hover {
+      background-color: #5a95f5;
+    }
+
+    &.active {
+      background-color: #0b51c5;
+    }
+  }
+}
+
+.publications ol.bibliography li {
+  .title {
+    font-weight: 600;
+  }
+
+  .author {
+    color: v.$grey-color;
+
+    a {
+      color: inherit;
+      border-bottom: none;
+    }
+
+    > em {
+      border-bottom: none;
+    }
+  }
+
+  .links a.btn {
+    border-width: 2px;
+    border-radius: 1rem;
+    padding: 0.25rem 0.5rem;
+  }
+}
+
+// Footer
+
+footer .social {
+  display: inline;
+
+  a {
+    font-size: 1rem;
+  }
+}
+
+.wechat-modal {
+  z-index: 2000; // above the fixed navbar and footer
+}

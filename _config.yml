@@ -252,6 +252,49 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  # ---------------------------------------------------------------------------
+  # Demo content from the al-folio template, deactivated: the files stay in the
+  # repository as starting points but are not built or published.
+  # To use one, either copy it to a new file name, or delete its line here (plus
+  # the lines of any demo assets it needs). New files are published as usual.
+  # Pages: a blog needs _pages/blog.md, project cards need _pages/projects.md.
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/dropdown.md
+  - _pages/plugins.md
+  - _pages/profiles.md
+  - _pages/projects.md
+  - _pages/repositories.md
+  # Collections (posts dated 2026 or later are published)
+  - _posts/201?-*
+  - _posts/202[0-5]-*
+  - _books/the_godfather.md
+  - _projects/[1-9]_project.md
+  - _teachings/data-science-fundamentals.md
+  - _teachings/introduction-to-machine-learning.md
+  # Assets
+  - assets/audio/epicaly-short-113909.mp3
+  - assets/bibliography/2018-12-22-distill.bib
+  - assets/html/relativity.html
+  - assets/img/[1-9].jpg
+  - assets/img/1[0-2].jpg
+  - assets/img/book_covers/the_godfather.jpg
+  - assets/img/prof_pic.jpg
+  - assets/img/prof_pic_color.png
+  - assets/img/publication_preview/brownian-motion.gif
+  - assets/img/publication_preview/wave-mechanics.gif
+  - assets/img/rhino.png
+  - assets/img/star-history-dark.svg
+  - assets/img/star-history-light.svg
+  - assets/img/template_error.png
+  - assets/json/resume.json
+  - assets/json/table_data.json
+  - assets/jupyter/blog.ipynb
+  - assets/pdf/example_pdf.pdf
+  - assets/plotly/demo.html
+  - assets/rendercv/
+  - assets/video/pexels-engin-akyurt-6069112-960x540-30fps.mp4
+  - assets/video/tutorial_al_folio.mp4
 keep_files:
   - CNAME
   - .nojekyll

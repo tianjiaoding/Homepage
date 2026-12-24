@@ -32,3 +32,122 @@
 "planck":
   - firstname: ["Max"]
     url: https://en.wikipedia.org/wiki/Max_Planck
+
+"ding":
+  - firstname: ["Tianyu"]
+    url: https://www.tianyuding.com/
+
+"zhu":
+  - firstname: ["Zhihui"]
+    url: https://zhihuizhu.github.io/
+
+"wang":
+  - firstname: ["Yifan"]
+    url: https://yifanwang.cc/
+
+  - firstname: ["Zhangyang"]
+    url: https://www.vita-group.space/pi
+
+"robinson":
+  - firstname: ["Daniel P."]
+    url: https://coral.ise.lehigh.edu/danielprobinson/
+
+"tsakiris":
+  - firstname: ["Manolis C."]
+    url: https://sites.google.com/site/manolisctsakiris/
+
+"vidal":
+  - firstname: ["René"]
+    url: http://vision.jhu.edu/rvidal.html
+
+"zhou":
+  - firstname: ["Zihan"]
+    url: https://zihan-z.github.io/
+
+"gao":
+  - firstname: ["Shenghua"]
+    url: https://sist.shanghaitech.edu.cn/sist_en/2020/0814/c7582a54772/page.htm
+
+"ma":
+  - firstname: ["Yi"]
+    url: https://people.eecs.berkeley.edu/~yima/
+
+"kneip":
+  - firstname: ["Laurent"]
+    url: http://mpl.sist.shanghaitech.edu.cn/Director.html
+
+"haeffele":
+  - firstname: ["Benjamin D."]
+    url: http://www.cis.jhu.edu/~haeffele/
+
+"chan":
+  - firstname: ["Kwan Ho Ryan"]
+    url: https://ryanchankh.github.io/
+
+"lim":
+  - firstname: ["Derek"]
+    url: https://cptq.github.io/
+
+"peng":
+  - firstname: ["Liangzu"]
+    url: https://www.liangzu.org/
+
+"baek":
+  - firstname: ["Christina"]
+    url: https://kebaek.github.io/
+
+"wu":
+  - firstname: ["Ziyang"]
+    url: https://robinwu218.github.io/
+
+"tong":
+  - firstname: ["Shengbang"]
+    url: https://tsb0601.github.io/petertongsb/
+
+"chu":
+  - firstname: ["Tianzhe"]
+    url: https://tianzhechu.com/
+
+"dai":
+  - firstname: ["Xili"]
+    url: https://delay-xili.github.io/
+
+"luo":
+  - firstname: ["Jinqi"]
+    url: https://peterljq.github.io/
+
+"thaker":
+  - firstname: ["Darshan"]
+    url: https://darshanthaker.github.io/
+
+"chattopadhyay":
+  - firstname: ["Aditya"]
+    url: https://achatto1.github.io/
+
+"callison-burch":
+  - firstname: ["Chris"]
+    url: https://www.cis.upenn.edu/~ccb/
+
+"shinde":
+  - firstname: ["Nimita"]
+    url: https://sites.google.com/view/nimitashinde
+
+"pai":
+  - firstname: ["Druv"]
+    url: https://druvpai.github.io/
+
+"yu":
+  - firstname: ["Yaodong"]
+    url: https://yaodongyu.github.io/
+
+"min":
+  - firstname: ["Hancheng"]
+    url: https://hanchmin.github.io/
+
+"balzano":
+  - firstname: ["Laura"]
+    url: https://web.eecs.umich.edu/~girasole/
+
+"qu":
+  - firstname: ["Qing"]
+    url: https://qingqu.engin.umich.edu/

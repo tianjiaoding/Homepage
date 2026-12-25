@@ -2,8 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: >
-  PhD Student • <a href="https://ideas.seas.upenn.edu/" target="_blank">Innovation in Data Engineering and Science (IDEAS)</a> • <a href="https://www.upenn.edu/" target="_blank">University of Pennsylvania</a> • <a href="mailto:tjding@upenn.edu"> Email: tjding@upenn.edu</a>
+subtitle: 
 
 profile:
   align: right
@@ -32,28 +31,25 @@ Put your address / P.O. box / other info right below your picture. You can also 
 
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
 
-Hi there! I am a PhD candidate at [University of Pennsylvania](https://www.upenn.edu/){:target="\_blank"}, advised by [René Vidal](http://cis.jhu.edu/~rvidal/){:target="\_blank"}. I work closely with [Benjamin D. Haeffele](https://www.cis.jhu.edu/~haeffele/){:target="\_blank"} and [Yi Ma](http://people.eecs.berkeley.edu/~yima/){:target="\_blank"}. Prior to my PhD, I was a research assistant at [ShanghaiTech University](https://sist.shanghaitech.edu.cn/sist_en/){:target="\_blank"}, advised by [Manolis C. Tsakiris](https://sites.google.com/site/manolisctsakiris/){:target="\_blank"} and collaborating with [Laurent Kneip](https://mpl.sist.shanghaitech.edu.cn/Director.html){:target="\_blank"}. I received a master's degree in applied mathematics and statistics from [Johns Hopkins University](https://www.jhu.edu/){:target="\_blank"}, and a bachelor's in computer science with honor from [ShanghaiTech](https://sist.shanghaitech.edu.cn/sist_en/){:target="\_blank"}.
+<!-- Postdoctoral Researcher • <a href="https://ideas.seas.upenn.edu/" target="_blank">Innovation in Data Engineering and Science (IDEAS)</a> • <a href="https://www.upenn.edu/" target="_blank">University of Pennsylvania</a> • <a href="mailto:tjding@upenn.edu"> Email: tjding@upenn.edu</a> -->
 
-<!-- My research interests lie in the theoretical foundations of machine learning and data science as well as emerging applications. As such, I aim to develop both rigorous mathematics and practical implementations in my work. In particular, my recent work can be categorized into: 1) geometric 3D vision 2) manifold clustering 3) sparse representation learning for foundation models 4) trustworthy AI. -->
-<!-- ## Research -->
+Hey there! I am a Penn AI Fellow, and a postdoctoral researcher in the [Department of Electrical and Systems Engineering](https://www.ese.upenn.edu/){:target="\_blank"} at [University of Pennsylvania](https://www.upenn.edu/){:target="\_blank"}, advised by [René Vidal](http://cis.jhu.edu/~rvidal/){:target="\_blank"}. 
 
-My research interests center on theoretical foundations of machine learning and emerging applications. On one hand, I use mathematics to **understand when and why existing empirical paradigms work**. On the other hand, these insights allow me to **develop practical algorithms that are more robust, trustworthy, and efficient**. As such, my work typically involves theory, controlled simulations, and large-scale applications. 
+<!-- My research interests center on theoretical foundations of machine learning and emerging applications. On one hand, I use mathematics to **understand when and why existing empirical paradigms work**. On the other hand, these insights allow me to **develop practical algorithms that are more robust, trustworthy, and efficient**. As such, my work typically involves theory, controlled simulations, and large-scale applications.  -->
+I envision a future where AI models are transparent, trustworthy, and efficient. Towards this goal, I develop the **theoretical
+foundations** of AI, use the resulting insights to design algorithms, and implement them in **emerging applications** to understand
+new challenges. My research draw on principles from unsupervised learning, optimization, geometry, sparsity, and large-scale engineering.
 
-<span style="color: #c9302c; font-weight: bold;">I am on the 2026 job market. Happy to chat if you see a good fit for your lab, organization, or institute!</span> You may view [my CV](/cv/) and [papers clustered by keywords](#papers-section).
+<!-- I work closely with [Benjamin D. Haeffele](https://www.cis.jhu.edu/~haeffele/){:target="\_blank"} and [Yi Ma](http://people.eecs.berkeley.edu/~yima/){:target="\_blank"}. -->
+Previously, I received a doctoral degree in computer and information scince from Penn, advised by [René Vidal](http://cis.jhu.edu/~rvidal/){:target="\_blank"}; a master's in applied mathematics and statistics from [Johns Hopkins University](https://www.jhu.edu/){:target="\_blank"}; and a bachelor's in computer science with honor from [ShanghaiTech University](https://sist.shanghaitech.edu.cn/sist_en/){:target="\_blank"}. I have also spent time as a applied scientist intern at the AWS agentic AI team at Amazon, and as a research assistant advised by [Manolis C. Tsakiris](https://sites.google.com/site/manolisctsakiris/).
+ <!-- I was a research assistant at [ShanghaiTech University](https://sist.shanghaitech.edu.cn/sist_en/){:target="\_blank"}, advised by [Manolis C. Tsakiris](https://sites.google.com/site/manolisctsakiris/){:target="\_blank"} and collaborating with [Laurent Kneip](https://mpl.sist.shanghaitech.edu.cn/Director.html){:target="\_blank"}.  -->
 
-<!-- - **Trustworthy ML**: understand and control the generation of generative models of multiples modalities; develop algorithms that are robust to data corruptions (noise, outliers, false connections among clusters)
-- **Efficient ML**: efficient neural architectures, provably convergent algorithms, 
-- **Unsupervised ML**: manifold learning and clustering, representation learning for foundation models, outlier rejection -->
-
-
-
-<!-- I aim to develop both rigorous mathematics and practical implementations in my work. Recent projects include 1) geometric 3D vision 2) manifold clustering 3) sparse representation learning for foundation models 4) trustworthy AI. -->
-<!-- In particular, I study manifold learning and clustering, 3D vision and robotics. -->
-
-
+<!-- <span style="color: #c9302c; font-weight: bold;"> </span> -->
+**I am on the 2027 job market.** Happy to chat if you see a good fit for your lab or institute! You may view [my CV](/cv/) and [papers clustered by keywords](#papers-section).  
 
 {% details **Reaching out to me** %}
 I am glad to [chat about research, advising, collaborations, life, and fun](https://calendar.app.google/nvvmk8SyRUcHKMvg9){:target="\_blank"}. 
 
 **Undergraduate and MS students**: If you are interested in doing research with me, feel free to contact me. The recommended time investment is at least 15 hours per week. Students I have mentored have gone on to PhD programs at UC Berkeley, Hong Kong University, MIT, NYU, and to full-time roles at Google and Meta.
 {% enddetails %}
+

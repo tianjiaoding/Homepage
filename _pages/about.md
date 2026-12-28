@@ -45,7 +45,7 @@ Previously, I received a doctoral degree in computer and information science fro
  <!-- I was a research assistant at [ShanghaiTech University](https://sist.shanghaitech.edu.cn/sist_en/){:target="\_blank"}, advised by [Manolis C. Tsakiris](https://sites.google.com/site/manolisctsakiris/){:target="\_blank"} and collaborating with [Laurent Kneip](https://mpl.sist.shanghaitech.edu.cn/Director.html){:target="\_blank"}.  -->
 
 <!-- <span style="color: #c9302c; font-weight: bold;"> </span> -->
-**I am on the 2027 job market.** Happy to chat if you see a good fit for your lab or institute! You may view [my CV](/cv/) and [papers clustered by keywords](#papers-section).  
+**I am on the 2027 job market.** Happy to chat if you see a good fit for your lab or institute! Here are my [CV](/cv/), [research statement](/assets/pdf/Research-Statement-TianjiaoDing.pdf), [teaching statement](/assets/pdf/Teaching-Statement-TianjiaoDing.pdf), and [papers clustered by keywords](#papers-section).  
 
 {% details **Reaching out to me** %}
 I am glad to [chat about research, advising, collaborations, life, and fun](https://calendar.app.google/nvvmk8SyRUcHKMvg9){:target="\_blank"}. 

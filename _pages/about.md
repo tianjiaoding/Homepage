@@ -38,14 +38,14 @@ Hey there! I am a Penn AI Fellow, and a postdoctoral researcher in the [Departme
 <!-- My research interests center on theoretical foundations of machine learning and emerging applications. On one hand, I use mathematics to **understand when and why existing empirical paradigms work**. On the other hand, these insights allow me to **develop practical algorithms that are more robust, trustworthy, and efficient**. As such, my work typically involves theory, controlled simulations, and large-scale applications.  -->
 I envision a future where AI models are transparent, trustworthy, and efficient. Towards this goal, I develop the **theoretical
 foundations** of AI, use the resulting insights to design algorithms, and implement them in **emerging applications** to understand
-new challenges. My research draws on principles from unsupervised learning, optimization, geometry, sparsity, and large-scale engineering.
+new challenges. My research draws on principles from unsupervised learning, optimization, geometry, sparsity, and large-scale engineering. See my [research statement](/rs/).
 
 <!-- I work closely with [Benjamin D. Haeffele](https://www.cis.jhu.edu/~haeffele/){:target="\_blank"} and [Yi Ma](http://people.eecs.berkeley.edu/~yima/){:target="\_blank"}. -->
 Previously, I received a doctoral degree in computer and information science from Penn, advised by [René Vidal](http://cis.jhu.edu/~rvidal/){:target="\_blank"}; a master's in applied mathematics and statistics from [Johns Hopkins University](https://www.jhu.edu/){:target="\_blank"}; and a bachelor's in computer science with honor from [ShanghaiTech University](https://sist.shanghaitech.edu.cn/sist_en/){:target="\_blank"}. I have also spent time as an applied scientist intern at the AWS agentic AI team at Amazon, and as a research assistant advised by [Manolis C. Tsakiris](https://sites.google.com/site/manolisctsakiris/).
  <!-- I was a research assistant at [ShanghaiTech University](https://sist.shanghaitech.edu.cn/sist_en/){:target="\_blank"}, advised by [Manolis C. Tsakiris](https://sites.google.com/site/manolisctsakiris/){:target="\_blank"} and collaborating with [Laurent Kneip](https://mpl.sist.shanghaitech.edu.cn/Director.html){:target="\_blank"}.  -->
 
 <!-- <span style="color: #c9302c; font-weight: bold;"> </span> -->
-**I am on the 2027 job market.** Happy to chat if you see a good fit for your lab or institute! Here are my [CV](/cv/), [research statement](/assets/pdf/Research-Statement-TianjiaoDing.pdf), [teaching statement](/assets/pdf/Teaching-Statement-TianjiaoDing.pdf), and [papers clustered by keywords](#papers-section).  
+**I am on the 2027 job market.** Happy to chat if you see a good fit for your lab or institute! Here are my [CV](/cv/), [research statement](/rs/), [teaching statement](/assets/pdf/Teaching-Statement-TianjiaoDing.pdf), and [papers clustered by keywords](#papers-section).  
 
 {% details **Reaching out to me** %}
 I am glad to [chat about research, advising, collaborations, life, and fun](https://calendar.app.google/nvvmk8SyRUcHKMvg9){:target="\_blank"}. 
